@@ -1,0 +1,1 @@
+export default function Home(){return <iframe title="LF — protótipo operacional" src="/legacy/index.html" className="legacy"/>}
